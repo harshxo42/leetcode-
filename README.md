@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/harshxo42/leetcode-/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/harshxo42/leetcode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0190-reverse-bits](https://github.com/harshxo42/leetcode-/tree/master/0190-reverse-bits) |
 ## Tree
 |  |
 | ------- |
@@ -134,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/harshxo42/leetcode-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/harshxo42/leetcode-/tree/master/0018-4sum) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/harshxo42/leetcode-/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
