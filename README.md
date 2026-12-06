@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/harshxo42/leetcode-/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/harshxo42/leetcode-/tree/master/0068-text-justification) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/harshxo42/leetcode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0198-house-robber](https://github.com/harshxo42/leetcode-/tree/master/0198-house-robber) |
 | [0283-move-zeroes](https://github.com/harshxo42/leetcode-/tree/master/0283-move-zeroes) |
 ## Backtracking
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/harshxo42/leetcode-/tree/master/0053-maximum-subarray) |
+| [0198-house-robber](https://github.com/harshxo42/leetcode-/tree/master/0198-house-robber) |
 ## Linked List
 |  |
 | ------- |
