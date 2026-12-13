@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/harshxo42/leetcode-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/harshxo42/leetcode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/harshxo42/leetcode-/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/harshxo42/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/harshxo42/leetcode-/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/harshxo42/leetcode-/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/harshxo42/leetcode-/tree/master/0053-maximum-subarray) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/harshxo42/leetcode-/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/harshxo42/leetcode-/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harshxo42/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/harshxo42/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0283-move-zeroes](https://github.com/harshxo42/leetcode-/tree/master/0283-move-zeroes) |
 ## Matrix
 |  |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/harshxo42/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/harshxo42/leetcode-/tree/master/0053-maximum-subarray) |
 | [0198-house-robber](https://github.com/harshxo42/leetcode-/tree/master/0198-house-robber) |
 ## Linked List
@@ -141,4 +144,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/harshxo42/leetcode-/tree/master/0190-reverse-bits) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harshxo42/leetcode-/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/harshxo42/leetcode-/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
