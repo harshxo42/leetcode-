@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/harshxo42/leetcode-/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/harshxo42/leetcode-/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/harshxo42/leetcode-/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0049-group-anagrams](https://github.com/harshxo42/leetcode-/tree/master/0049-group-anagrams) |
 ## Math
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harshxo42/leetcode-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/harshxo42/leetcode-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/harshxo42/leetcode-/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/harshxo42/leetcode-/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/harshxo42/leetcode-/tree/master/0068-text-justification) |
 | [0686-repeated-string-match](https://github.com/harshxo42/leetcode-/tree/master/0686-repeated-string-match) |
 ## Array
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/harshxo42/leetcode-/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/harshxo42/leetcode-/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/harshxo42/leetcode-/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/harshxo42/leetcode-/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/harshxo42/leetcode-/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/harshxo42/leetcode-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/harshxo42/leetcode-/tree/master/0066-plus-one) |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/harshxo42/leetcode-/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/harshxo42/leetcode-/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/harshxo42/leetcode-/tree/master/0049-group-anagrams) |
 ## Bit Manipulation
 |  |
 | ------- |
